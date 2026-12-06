@@ -1,2 +1,26 @@
-# GhostFalcon-zmw
-A Unified Decision-Making Framework for Military and Financial systems based on POMDP. (基于POMDP的军事与金融统一决策框架)A Unified Decision-Making Framework for Military and Financial systems based on POMDP. (基于POMDP的军事与金融统一决策框架)
+#幽灵猎鹰-zmw
+基于POMDP的军事和金融系统统一决策框架。（基于波姆DP的军事与金融统一决策框架）基于波姆DP的军事与金融系统统一决策框架。（基于波姆方案的军事与金融统一决策框架）
+# Ghost Falcon Framework (幽灵隼框架)
+
+> **终极宗旨**加强人的决策，而不是取代人的判断。(增强人类决策能力，而非替代人类判断)
+
+## 🌌概述（概述）
+幽灵猎鹰框架是为在极端不确定性下进行顺序决策而设计的统一的数学体系结构，它弥合了两者之间的差距。**军事侦察**（对抗性欺骗）和**金融投资**（市场波动）使用部分可观测马尔可夫决策过程（POMDP）的共享形式主义。
+
+## 🧠 Core Architecture (核心架构)
+- **基本模型**: POMDP `( S, A, O, T, R, Ω )`
+- **信仰更新**贝叶斯滤波
+- **对抗处理**三神问题&欺骗下的探险
+- **财务优化**黄金七因素定价与均值方差优化
+- **跨领域技术**:神经符号人工智能与量子增强优化（QAOA）
+
+## 📂仓库结构（仓库结构—*待建*)
+- `/docs`数学公式和推导。
+- `/src`Python实现（PO MDP环境，贝叶斯求解器）。
+- `/反向测试`历史性和前瞻性测试框架。
+
+## 🚀状态（当前状态）
+**理论草稿（理论草稿阶段）**- 核心公式和统一原则已经建立。实施和反演尚待进行。
+
+## ⚠️免责声明（免责声明）
+该框架仅用于学术研究和决策支持仿真。
